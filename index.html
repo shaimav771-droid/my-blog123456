@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f8f9fa;
+color:#222;
+}
+
+header{
+background:#000;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:white;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.blogs{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+}
+
+.card p{
+padding:0 15px 15px;
+}
+
+.card button{
+margin:15px;
+padding:10px 20px;
+background:black;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>My Blog</h1>
+    <p>Sharing Ideas, Stories & Knowledge</p>
+</header>
+
+<section class="hero">
+    <h2>Welcome to My Blog</h2>
+    <p>Discover articles, stories and inspiration.</p>
+</section>
+
+<section class="blogs">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800" alt="">
+        <h3>Study Tips for Students</h3>
+        <p>Learn effective techniques to improve your productivity.</p>
+        <button onclick="readMore()">Read More</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="">
+        <h3>Technology Trends</h3>
+        <p>Explore the latest innovations shaping our future.</p>
+        <button onclick="readMore()">Read More</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800" alt="">
+        <h3>Daily Motivation</h3>
+        <p>Stay inspired and achieve your goals every day.</p>
+        <button onclick="readMore()">Read More</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 My Blog. All Rights Reserved.</p>
+</footer>
+
+<script>
+function readMore() {
+    alert("Blog details page coming soon!");
+}
+</script>
+
+</body>
+</html>
